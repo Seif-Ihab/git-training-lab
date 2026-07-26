@@ -1,10 +1,10 @@
 Trainer: Seif Ihab
 
 # DO NOT ADD A NEW LINE - REPLACE THE LINE BELOW WITH YOUR OWN NAME
-Owner: TBD
+Owner: Abdulrahman Reda
 
 # DO NOT ADD A NEW LINE - REPLACE THE LINE BELOW WITH YOUR OWN ROLE
-Current Feature Owner: nobody yet
+Current Feature Owner: Abdulrahman - power
 
 Interns:
 1. Intern A - Name: _____________  GitHub: _____________
