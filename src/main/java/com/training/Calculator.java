@@ -11,6 +11,15 @@ public class Calculator {
     }
 
     // DO NOT ADD YOUR METHOD ANYWHERE ELSE - REPLACE THE LINE BELOW WITH YOUR NEW METHOD
+    // TODO: add your operation here
+    public int power(int base,int exponrnt)
+    {
+        int result=1;
+        for (int i=0;i<exponrnt;i++)
+        {
+            result*=base;
+        }
+        return result;
      public int divide (int a  ,int b ){
 
         return a/b ;
